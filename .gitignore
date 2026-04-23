@@ -1,0 +1,17 @@
+# React
+frontend/node_modules
+frontend/build
+frontend/.env
+
+# Java / Spring Boot
+backend/target/
+*.class
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
